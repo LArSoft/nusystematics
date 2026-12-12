@@ -250,7 +250,7 @@ libdir	fq_dir		lib
 #
 ####################################
 product			version		qual	flags		<table_format=2>
-nugen			v1_25_01	-
+nugen			v1_25_01_01	-
 systematicstools	v01_06_00	-
 cetmodules		v3_27_04	-	only_for_build
 end_product_list
